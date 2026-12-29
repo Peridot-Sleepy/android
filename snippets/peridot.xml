@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
-  <!-- Peridot 6.12 Device & Kernel -->
-  <project path="device/xiaomi/peridot" name="Peridot-Sleepy/device_xiaomi_peridot_6.12" remote="peridot-sleepy" revision="refs/heads/6.12" />
-  <project path="kernel/xiaomi/sm8635" name="sleep-bugy/kernel_xiaomi_sm8635_6.12" remote="private" revision="refs/heads/6.12" />
-  <project path="kernel/xiaomi/sm8635-modules" name="Peridot-Sleepy/kernel_xiaomi_sm8635-modules-6.12" remote="peridot-sleepy" revision="refs/heads/6.12" />
-  <project path="kernel/xiaomi/sm8635-devicetrees" name="Peridot-Sleepy/kernel_xiaomi_sm8635-devicetrees-6.12" remote="peridot-sleepy" revision="refs/heads/6.12" />
+  <!-- Peridot 6.1 Device & Kernel -->
+  <project path="device/xiaomi/peridot" name="Peridot-Sleepy/device_xiaomi_peridot" remote="peridot-sleepy" revision="refs/heads/Lunaris-A16.2" />
+  <project path="kernel/xiaomi/sm8635" name="sleep-bugy/kernel_xiaomi_sm8635" remote="private" revision="refs/heads/SleepX-Google-6.1.196-LTS" />
+  <project path="kernel/xiaomi/sm8635-modules" name="Peridot-Sleepy/kernel_xiaomi_sm8635-modules" remote="peridot-sleepy" revision="refs/heads/A16.2" />
+  <project path="kernel/xiaomi/sm8635-devicetrees" name="Peridot-Sleepy/kernel_xiaomi_sm8635-devicetrees" remote="peridot-sleepy" revision="refs/heads/A16.2" />
 
   <!-- Peridot Vendor, Hardware & Extras -->
   <project path="vendor/xiaomi/peridot" name="Peridot-Sleepy/vendor_xiaomi_peridot" remote="peridot-sleepy" revision="refs/heads/A16.2" />
