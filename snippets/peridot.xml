@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Peridot 6.12 Device & Kernel -->
+  <project path="device/xiaomi/peridot" name="Peridot-Sleepy/device_xiaomi_peridot_6.12" remote="peridot-sleepy" revision="refs/heads/6.12" />
+  <project path="kernel/xiaomi/sm8635" name="sleep-bugy/kernel_xiaomi_sm8635_6.12" remote="private" revision="refs/heads/6.12" />
+  <project path="kernel/xiaomi/sm8635-modules" name="Peridot-Sleepy/kernel_xiaomi_sm8635-modules-6.12" remote="peridot-sleepy" revision="refs/heads/6.12" />
+  <project path="kernel/xiaomi/sm8635-devicetrees" name="Peridot-Sleepy/kernel_xiaomi_sm8635-devicetrees-6.12" remote="peridot-sleepy" revision="refs/heads/6.12" />
+
+  <!-- Peridot Vendor, Hardware & Extras -->
+  <project path="vendor/xiaomi/peridot" name="Peridot-Sleepy/vendor_xiaomi_peridot" remote="peridot-sleepy" revision="refs/heads/A16.2" />
+  <project path="hardware/xiaomi" name="Peridot-Sleepy/hardware_xiaomi" remote="peridot-sleepy" revision="refs/heads/A16.2" />
+  <project path="device/xiaomi/peridot-miuicamera" name="Peridot-Sleepy/device_xiaomi_peridot-miuicamera" remote="peridot-sleepy" revision="refs/heads/A16.2" />
+  <project path="vendor/xiaomi/peridot-miuicamera" name="Peridot-Sleepy/vendor_xiaomi_peridot-leica" remote="peridot-sleepy" revision="refs/heads/A16.2" />
+  <project path="packages/apps/XiaomiParts" name="Peridot-Sleepy/packages_apps_XiaomiParts" remote="peridot-sleepy" revision="refs/heads/16.2-Beta" />
+  <project path="packages/apps/ViPER4AndroidFX" name="Peridot-Sleepy/packages_apps_ViPER4AndroidFX" remote="peridot-sleepy" revision="refs/heads/A16.2" />
+
+</manifest>
